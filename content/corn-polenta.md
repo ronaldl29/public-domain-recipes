@@ -5,6 +5,8 @@ date: 2025-12-15
 author: "pestanzul"
 ---
 
+![Corn polenta](/pix/corn-polenta.webp)
+
 Polenta is basically cereal flour boiled in water until thick.
 It was a common peasant dish in many areas of Italy, thus many versions exist,
 varying in consistency (from almost liquid to thick enough to make slices) and

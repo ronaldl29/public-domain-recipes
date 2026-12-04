@@ -5,6 +5,8 @@ date: 2024-07-11
 author: i4k1
 ---
 
+![Mushroom sauce](/pix/mushroom-sauce.webp)
+
 This is a simple mushroom sauce recipe. Goes great with [pasta](/pasta/).
 
 - ⏲️ Prep time: 5 min
