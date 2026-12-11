@@ -33,6 +33,14 @@
       <a href="{{ (.Site.Home.OutputFormats.Get "rss").Permalink }}">
         <img src="{{ $rss.RelPermalink }}" alt="RSS Feed" title="Subscribe via RSS for updates.">
       </a>
+      {{ $mastodon := resources.Get "mastodon.svg" }}
+      <a href="https://mastodon.social/@publicdomainrecipes">
+        <img src="{{ $mastodon.RelPermalink }}" alt="Mastodon" title="Subscribe to our Mastodon.">
+      </a>
+      {{ $bluesky := resources.Get "bluesky.svg" }}
+      <a href="https://bsky.app/profile/publicdomainrecipe.bsky.social">
+        <img src="{{ $bluesky.RelPermalink }}" alt="Bluesky" title="Subscribe to our Bluesky.">
+      </a>
     </div>
   </footer>
 </body>

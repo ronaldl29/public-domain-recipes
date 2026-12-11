@@ -81,6 +81,11 @@ footer {
 }
 
 #feed {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
   margin: 1em auto ;
   img {
     max-height: 1.5em ;
