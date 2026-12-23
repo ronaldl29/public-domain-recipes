@@ -32,6 +32,7 @@ This project is a continuation of Luke Smith's [based.cooking project](https://g
 - The file needs to be `\n` terminated in unix-fashion (if you're on Linux you don't need to care, it should be automatic).
 
 You may include a json file with your personal links/donation addresses in `data/authors/your-name.json`.
+Crypto addresses go under `btc`, `xmr`, `eth` or `xno` (Nano).
 
 ### Tags
 
